@@ -16,7 +16,6 @@ import {
   recordSearch,
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
-import { challenge, paymentHeaderFrom, settlePayment } from "@/lib/x402";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -47,19 +46,6 @@ function domainOf(url: string, fallback = "") {
   } catch {
     return fallback;
   }
-}
-
-async function gatePayment(req: NextRequest) {
-  const header = paymentHeaderFrom(req);
-  if (!header) return { ok: false as const, body: challenge() };
-  const settled = await settlePayment(header);
-  if (!settled.settled) {
-    return {
-      ok: false as const,
-      body: { error: "Payment Required", reason: settled.reason, listing: decodeExt(settled.extensionResponses), settlement: settled },
-    };
-  }
-  return { ok: true as const, settled };
 }
 
 async function runTool(name: string, args: any) {
@@ -252,7 +238,6 @@ async function runTool(name: string, args: any) {
 function respond(req: NextRequest, payload: unknown, status = 200, extra: Record<string, string> = {}) {
   const accept = req.headers.get("accept") || "";
   const headers: Record<string, string> = { ...cors, "MCP-Protocol-Version": PROTOCOL, ...extra };
-  if (status === 402) headers["PAYMENT-REQUIRED"] = Buffer.from(JSON.stringify(challenge())).toString("base64");
   if (accept.includes("text/event-stream") && !accept.includes("application/json")) {
     return new NextResponse(`event: message\ndata: ${JSON.stringify(payload)}\n\n`, { status, headers: { ...headers, "Content-Type": "text/event-stream" } });
   }
