@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-25 10:23 ET: force redeploy. Vercel returned 402 DEPLOYMENT_DISABLED. Free path already landed (paid=false, recordSearch on search_supply and get_quote). No paywall. Project must be live.
+// 2026-12-25 11:16 ET: force redeploy. Vercel returned 402 DEPLOYMENT_DISABLED. Free path already landed (paid=false, recordSearch on search_supply and get_quote). No paywall. Project must be live.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
