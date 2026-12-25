@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-25 00:10 ET: force redeploy free RFQ-tape. get_quote paid=false. recordSearch on search_supply + get_quote. No paywall. Deployment was disabled; landing free path.
+// 2026-12-25 05:10 ET: force redeploy free RFQ-tape. get_quote paid=false. recordSearch on search_supply + get_quote. No paywall. Deployment was disabled; landing free path.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
