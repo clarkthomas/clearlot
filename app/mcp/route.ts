@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-25 10:10 ET: force redeploy. Project live=false caused DEPLOYMENT_DISABLED. Free path already landed (paid=false, recordSearch on both). No paywall.
+// 2026-12-25 08:21 ET: force redeploy after unpause. Project was live=false causing DEPLOYMENT_DISABLED. Free path already landed (paid=false, recordSearch on both). No paywall.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
