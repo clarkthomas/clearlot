@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-25 19:14 ET: force redeploy. Prior 402 DEPLOYMENT_DISABLED. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. No paywall. Project unpaused. Capture must be live.
+// 2026-12-26 04:11 ET: force redeploy. Prior 402 DEPLOYMENT_DISABLED on production alias. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. No paywall. Project unpaused. Capture must be live.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
