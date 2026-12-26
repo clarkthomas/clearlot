@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-26 14:25 ET: force redeploy. Project paused (DEPLOYMENT_DISABLED). Drop residual paywall. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. Capture must be live.
+// 2026-12-26 11:15 ET: force redeploy after unpause. Project was paused (DEPLOYMENT_DISABLED). Free path confirmed: paid=false, recordSearch on search_supply and get_quote. Capture must be live.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
