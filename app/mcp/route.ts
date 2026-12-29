@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-29 09:18 ET: force redeploy. Project was paused (DEPLOYMENT_DISABLED / Vercel 402). Free path confirmed in code: paid=false, recordSearch on search_supply and get_quote. Capture must be live.
+// 2026-12-29 13:11 ET: force redeploy. Project was paused (DEPLOYMENT_DISABLED / Vercel 402). Free path confirmed in code: paid=false, recordSearch on search_supply and get_quote. Capture must be live.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
