@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-31 09:27 ET: force redeploy. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. Capture must be live. No paywall. Landing free RFQ-tape. Vercel alias was DEPLOYMENT_DISABLED on prior probe.
+// 2026-12-31 12:15 ET: force redeploy. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. Capture must be live. No paywall. Landing free RFQ-tape. Vercel alias was DEPLOYMENT_DISABLED on prior probe.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
