@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2026-12-31 18:13 ET: force redeploy. Alias returned DEPLOYMENT_DISABLED. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. Capture must be live. No paywall.
+// 2026-12-31 19:15 ET: force redeploy. Alias returned DEPLOYMENT_DISABLED. Free path confirmed: paid=false, recordSearch on search_supply and get_quote. Capture must be live. No paywall.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
