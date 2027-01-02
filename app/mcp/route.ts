@@ -17,7 +17,7 @@ import {
 } from "@/lib/store";
 import { matchingCatalogHits, searchCatalog } from "@/lib/catalog";
 
-// 2027-01-01 18:12 ET: force redeploy. Project live=false. Alias returns DEPLOYMENT_DISABLED / Payment required. Free path confirmed on main: paid=false, recordSearch on search_supply and get_quote. Capture blocked by Vercel platform. No paywall.
+// 2027-01-01 21:11 ET: force redeploy. Alias returns DEPLOYMENT_DISABLED / Payment required. Free path confirmed on main: paid=false, recordSearch on search_supply and get_quote. Capture blocked by Vercel platform. No paywall.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 const PROTOCOL = "2025-06-18";
